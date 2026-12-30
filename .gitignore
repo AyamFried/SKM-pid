@@ -1,0 +1,16 @@
+Debug/
+Release/
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+.cproject
+.project
+.settings/
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
